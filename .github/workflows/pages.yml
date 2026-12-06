@@ -2,6 +2,12 @@ name: Publish laboratory site
 on:
   push:
     branches: [main]
+    paths:
+      - ci/build_pages.py
+      - deployment/assets.json
+      - examples/**/*.png
+      - examples/pca/PCA_analysis.pdf
+      - .github/workflows/pages.yml
   workflow_dispatch:
 permissions:
   contents: read

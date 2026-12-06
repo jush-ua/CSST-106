@@ -1,5 +1,6 @@
 """Build the GitHub Pages entry page from published laboratory evidence."""
 import html
+import hashlib
 import json
 import shutil
 from pathlib import Path
@@ -35,6 +36,9 @@ def build(destination=None):
     shutil.copyfile(ROOT/'examples/lab01/comparison.png',out/'figures/lab1-hero.png')
     shutil.copyfile(ROOT/'examples/pca/PCA_analysis.pdf',out/'PCA_analysis.pdf')
     (out/'.nojekyll').touch()
+    checksums={p.relative_to(out).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()
+               for p in sorted(out.rglob('*')) if p.is_file() and p.name!='site-manifest.json'}
+    (out/'site-manifest.json').write_text(json.dumps(checksums,indent=2)+'\n',encoding='utf-8')
     print(out)
     return out
 
