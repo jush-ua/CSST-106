@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "release": "demo-assets-v1",
+  "custom_model": {
+    "url": "https://github.com/jush-ua/CSST-106/releases/download/demo-assets-v1/lab06-best.pt",
+    "sha256": "2c64866a21fbec78d3bc12b7164fbcc3c7efc7bd68e8d5cd227f69646e115bf1",
+    "bytes": 5502938,
+    "epochs": 100,
+    "classes": [
+      "bottle",
+      "cup",
+      "phone"
+    ]
+  },
+  "surf": {
+    "url": "https://github.com/jush-ua/CSST-106/releases/download/demo-assets-v1/surf-cp311-manylinux2014-x86_64.tar.gz",
+    "sha256": null
+  },
+  "app_url": null
+}

@@ -22,3 +22,7 @@ runs/
 
 # Local pytest fixtures and imported sample pixels
 /pytest-of-*/
+
+/dist/
+/site/
+/cloud/.runtime/

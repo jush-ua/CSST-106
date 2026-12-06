@@ -1,0 +1,5 @@
+Runtime assets for the CSST106 online laboratory demo.
+
+Lab 06: YOLO11n trained for 100 epochs on the reviewed bottle/cup/phone COCO collection. See examples/lab06_custom for provenance, evaluation and limitations. Raw datasets and individual labels are excluded.
+
+SURF: pinned OpenCV/opencv_contrib 4.12.0 nonfree Linux runtime. Source and licence notices accompany the binary.
