@@ -32,7 +32,7 @@ def input_image(lab,default='Camera'):
     options=['Camera','Astronaut','Coffee','Coins']
     if lab=='02':options.insert(0,'Packaged input.jpg');default='Packaged input.jpg'
     choice=st.selectbox('Sample image',options,index=options.index(default),key=lab+'_sample')
-    upload=st.file_uploader('Or upload an image (up to 10 MB)',type=['jpg','jpeg','png'],key=lab+'_upload')
+    upload=st.file_uploader('Or upload an image (up to 10 MB)',type=['jpg','jpeg','png'],key=lab+'_upload',max_upload_size=10)
     if upload:return prepare_image(upload.getvalue())
     if choice=='Packaged input.jpg':return prepare_image((ROOT/'examples/lab02/input.jpg').read_bytes())
     return sample(choice)
@@ -59,6 +59,7 @@ def results(lab,images,metrics=None):
 def main():
     st.set_page_config(page_title='CSST106 · Vision laboratory',layout='wide')
     DATA.mkdir(parents=True,exist_ok=True)
+    cv2.setNumThreads(2)
     st.markdown('''<style>.block-container{max-width:1320px;padding-top:4.5rem}h1{letter-spacing:-.025em}
     [data-testid="stSidebar"]{border-right:1px solid #dce5e1}a{text-underline-offset:3px}</style>''',unsafe_allow_html=True)
     with st.sidebar:
@@ -112,7 +113,7 @@ def main():
                 if 'detection_result' in st.session_state:
                     outputs,metrics=st.session_state['detection_result'];st.image(outputs['output_detections.png'],caption='Most recent inference output');st.json(metrics,expanded=False)
                     st.download_button('Download detections',outputs['output_detections.png'],'detections.png','image/png')
-                video=st.file_uploader('Short recorded video',type=['mp4','mov','avi'])
+                video=st.file_uploader('Short recorded video',type=['mp4','mov','avi'],max_upload_size=25)
                 if st.button('Process video'):
                     if video is None:st.warning('Choose a video first.')
                     else:
@@ -150,7 +151,7 @@ def main():
                 st.session_state[state]=(out,{'clip_limit':clip,'tiles':tiles,'luminance_only':colour});st.session_state['histogram']=buffer.getvalue()
             if 'histogram' in st.session_state and state in st.session_state:st.image(st.session_state['histogram'],caption='Intensity histograms',width='stretch')
         elif lab=='04':
-            second=st.file_uploader('Second image (optional)',type=['jpg','jpeg','png'])
+            second=st.file_uploader('Second image (optional)',type=['jpg','jpeg','png'],max_upload_size=10)
             other=prepare_image(second.getvalue()) if second else cv2.rotate(image,cv2.ROTATE_90_CLOCKWISE)
             st.caption('Without a second upload, matching uses a 90-degree rotated copy.')
             threshold=st.number_input('SURF Hessian threshold',100,2000,400);upright=st.checkbox('Upright SURF');ratio=st.slider('Ratio threshold',.1,.95,.75,.05)

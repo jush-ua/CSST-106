@@ -48,3 +48,7 @@ Local Launch.cmd and start.ps1 continue to bind the Windows app to 127.0.0.1.
 ```
 
 The Verify hosted demo workflow tests a clean Linux environment, actual runtime downloads and inference, and records peak memory and resolved Python dependencies.
+
+## Verified deployment package
+
+The Pages site is live. The Linux runtime build and hosted integration workflow passed, including real SURF matching, pretrained/custom YOLO image inference, decoded video output and DeepLab segmentation. The recorded maximum worker resident set was 709,520 KiB. All 41 local regression tests passed. Linux dependency versions from that successful run are pinned through hosted-linux-requirements.txt. Streamlit account setup and the final public app URL remain to be completed; the Pages site does not yet advertise a working app link.

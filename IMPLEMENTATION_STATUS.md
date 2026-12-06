@@ -56,3 +56,5 @@ Lab 06 training freezes the dataset and split metadata. Two optimizer-bearing ch
 ## Online demonstration deployment
 
 The hosted entry point cloud/app.py provides session-private image processing and inference, with completed PCA and YOLO training results. Training and dataset modification remain local. A GitHub Pages entry site is built by ci/build_pages.py; the verified Streamlit URL is configured separately in deployment/assets.json. The custom YOLO checkpoint is distributed as a GitHub Release asset with a SHA-256 checksum. A Linux nonfree SURF package is built separately from pinned OpenCV/opencv_contrib 4.12.0 sources. See deployment/README.md for deployment status and verification steps.
+
+Deployment verification on 6 December 2026: the Pages site is live at https://jush-ua.github.io/CSST-106/. The Linux SURF Release build and hosted integration workflow passed real SURF, YOLO image/video and DeepLab inference checks. The full local suite passed 41 tests. Public Streamlit activation and its final app URL remain pending account setup; online app deployment is not yet complete.

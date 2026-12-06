@@ -1,3 +1,4 @@
+-c ../deployment/hosted-linux-requirements.txt
 --extra-index-url https://download.pytorch.org/whl/cpu
 streamlit>=1.41,<2
 numpy>=1.26,<3
