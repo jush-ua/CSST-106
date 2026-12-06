@@ -52,6 +52,7 @@ def results(lab,images,metrics=None):
     st.download_button('Download this comparison',raw,f'lab{lab}-results.zip','application/zip')
     # Only the current session's most recent three results are retained in memory.
     records=st.session_state.setdefault('demo_downloads',{})
+    records.pop(lab,None)
     records[lab]=raw
     while len(records)>3:records.pop(next(iter(records)))
 

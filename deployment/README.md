@@ -1,8 +1,7 @@
 # Online deployment
 
 The GitHub Pages entry site is published at https://jush-ua.github.io/CSST-106/.
-The interactive Python application runs separately on Streamlit Community Cloud.
-The site displays its Open app link only after an actual app URL is recorded in assets.json.
+The public interactive Python app is deployed at https://csst106-vision-laboratory.streamlit.app/ on Streamlit Community Cloud. The verified URL in assets.json supplies the Pages Open app button.
 
 ## Hosted features
 
@@ -51,4 +50,4 @@ The Verify hosted demo workflow tests a clean Linux environment, actual runtime 
 
 ## Verified deployment package
 
-The Pages site is live. The Linux runtime build and hosted integration workflow passed, including real SURF matching, pretrained/custom YOLO image inference, decoded video output and DeepLab segmentation. The recorded maximum worker resident set was 709,520 KiB. All 41 local regression tests passed. Linux dependency versions from that successful run are pinned through hosted-linux-requirements.txt. Streamlit account setup and the final public app URL remain to be completed; the Pages site does not yet advertise a working app link.
+The Pages site is live. The Linux runtime build and hosted integration workflow passed, including real SURF matching, pretrained/custom YOLO image inference, decoded video output and DeepLab segmentation. The recorded maximum worker resident set was 709,520 KiB. All 41 local regression tests passed. Linux dependency versions from that successful run are pinned through hosted-linux-requirements.txt. The public Streamlit deployment is verified. All seven pages were tested live, including image operations, edge/contrast processing, actual SURF/SIFT/ORB, PCA/PDF availability, pretrained and custom YOLO, a 12-frame video with 12 decoded output frames, classical segmentation and DeepLab output. The sharing setting is public. The Pages Open app button points to the deployed app.

@@ -6,7 +6,7 @@ A local Windows workbench for the seven CSST106 laboratory activities. The app i
 
 Project site: [CSST106 Vision laboratory](https://jush-ua.github.io/CSST-106/).
 
-The GitHub Pages site presents all seven experiments and links to the Python demonstration app once its Streamlit Community Cloud deployment is verified. The hosted app supports image processing and inference, completed PCA/training results, and session downloads. Training and dataset editing remain local. See [deployment/README.md](deployment/README.md) for hosting setup, runtime assets and limits.
+Open the [interactive laboratory app](https://csst106-vision-laboratory.streamlit.app/), or use the Open app button on the project site. The GitHub Pages site presents all seven experiments and links to the verified Streamlit Community Cloud app. The hosted app supports image processing and inference, completed PCA/training results, and session downloads. Training and dataset editing remain local. See [deployment/README.md](deployment/README.md) for hosting setup, runtime assets and limits.
 
 ## Start
 

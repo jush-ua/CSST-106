@@ -59,10 +59,13 @@ def test_results_do_not_cross_sessions_or_input_changes():
     assert 'result_02' not in first.session_state
 
 
-def test_pages_have_all_labs_and_no_unverified_app_link(tmp_path):
+def test_pages_have_all_labs_and_configured_public_app_link(tmp_path):
     from ci.build_pages import build
     root=build(tmp_path);text=(root/'index.html').read_text(encoding='utf-8')
     assert all(f'id="lab{i}"' in text for i in range(1,8))
     assert (root/'PCA_analysis.pdf').is_file()
     assert len(list((root/'figures').glob('*.png')))==8
     assert 'localhost' not in text and '127.0.0.1' not in text
+    configured=runtime.assets().get('app_url')
+    if configured:assert f'href="{configured}"' in text
+    else:assert 'Open the laboratory app' not in text
