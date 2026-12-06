@@ -21,7 +21,7 @@ The most recent three comparison ZIPs stay in the visitor's session memory until
 
 ## Runtime assets
 
-The demo-assets-v1 GitHub Release contains the approved custom YOLO weights and a pinned OpenCV/opencv_contrib 4.12.0 nonfree runtime for CPython 3.11 Linux x86-64.
+The demo-assets-v1 GitHub Release contains the trained custom YOLO weights and a pinned OpenCV/opencv_contrib 4.12.0 nonfree runtime for CPython 3.11 Linux x86-64.
 Their URLs and SHA-256 checksums are recorded in assets.json. Downloads are verified before use.
 The Linux runtime is built in manylinux2014 using GitHub Actions and runs in a separate NumPy 1.26.4 environment.
 OpenCV and third-party licence notices accompany it. See THIRD_PARTY_SOURCES.md for library and dataset sources.

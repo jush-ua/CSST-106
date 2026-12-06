@@ -14,7 +14,7 @@ Updated 26 November 2026. This CSST106 project implements seven computer vision 
 | 06 - YOLO detection | Reviewed/corrected public COCO annotations, 100 training epochs at 640 pixels, one held-out evaluation, ten reserved-image comparisons, metrics, charts and error analysis. Trained weights and image outputs are in the local deliverables ZIP. |
 | 07 - Segmentation | Otsu/adaptive thresholding, region growing, watershed, contour-based regions and DeepLab semantic segmentation; controlled, textured and natural-scene comparisons, sensitivity sweeps and quantitative analysis. |
 
-Source is published at https://github.com/jush-ua/CSST-106. The repository URL is submitted to the class spreadsheet. Experiment outputs and analyses are under examples/; large datasets, environments and trained weights remain local.
+Source is published at https://github.com/jush-ua/CSST-106. The repository URL is submitted to the class spreadsheet. Experiment outputs and analyses are under examples/; large datasets and environments remain local. The trained Lab 06 checkpoint is distributed separately through the demo-assets-v1 Release.
 
 ## Image inputs and annotation provenance
 

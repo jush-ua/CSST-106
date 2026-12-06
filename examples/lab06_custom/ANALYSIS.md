@@ -1,6 +1,6 @@
 # Lab 06 Curated object detection experiment
 
-Classes: 0=bottle, 1=cup, 2=phone. Source kind: curated_public. Annotation source: COCO instances_val2017; boxes imported, visually reviewed and corrected as needed. Raw images, annotations, videos and weights remain local. Source/capture groups were split and frozen before training.
+Classes: 0=bottle, 1=cup, 2=phone. Source kind: curated_public. Annotation source: COCO instances_val2017; boxes imported, visually reviewed and corrected as needed. Raw images, annotations and recordings remain local. The trained checkpoint is distributed separately as a versioned GitHub Release asset for online inference. Source/capture groups were split and frozen before training.
 
 COCO-pretrained weights have prior COCO exposure. This is a classroom fine-tuning exercise, not an independent benchmark.
 

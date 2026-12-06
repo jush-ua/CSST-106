@@ -225,7 +225,7 @@ def write_report(folder):
     lines=['# Lab 06 Curated object detection experiment','',
            'Classes: 0=bottle, 1=cup, 2=phone. '
            f"Source kind: {provenance.get('kind','not recorded')}. Annotation source: {provenance.get('annotation_source','not recorded')}. "
-           'Raw images, annotations, videos and weights remain local. Source/capture groups were split and frozen before training.','',
+           'Raw images, annotations and recordings remain local. The trained checkpoint is distributed separately as a versioned GitHub Release asset for online inference. Source/capture groups were split and frozen before training.','',
            provenance.get('disclosure','Image origin must be documented; no personal-photography claim is inferred.'),'',
            f"YOLO11n: {r['epochs_completed']} total epochs, input size 640, CPU, batch {r['batch']}, seed 42, no early stopping. "
            'Validation selected best.pt; the test split was evaluated once after training.','',

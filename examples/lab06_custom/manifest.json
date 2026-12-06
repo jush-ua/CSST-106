@@ -5,7 +5,7 @@
   "demonstration_images": 10,
   "live_webcam_tested": false,
   "artifacts_sha256": {
-    "ANALYSIS.md": "bdcec6d2ec8a301841b22d864d9eb27a0a526f2e3c845280b9bd16bfe32b1e29",
+    "ANALYSIS.md": "e3b728b238d875785c90981e18636e503c59c6009c379d22c093c461533117a7",
     "confusion_matrix.png": "e4c0492f6253c5296ca3f0293f38377a10397e479784aebc0aa6df95acd74d7d",
     "confusion_matrix_normalized.png": "e89a5154a05249fba6feed9fd444eec49aa3b5d81a8f71bc22dce2258b4c3c5c",
     "curation.json": "334b72ef9924311b08e6fcd4b59bbf2964a4c4ca6d310b662d34ce71ea9bdf86",
