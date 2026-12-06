@@ -5,7 +5,7 @@ secondaryBackgroundColor = "#F2F5F4"
 textColor = "#172C2A"
 font = "sans serif"
 [server]
-address = "127.0.0.1"
+address = "0.0.0.0"
 maxUploadSize = 100
 headless = true
 [browser]

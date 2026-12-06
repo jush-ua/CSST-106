@@ -2,6 +2,12 @@
 
 A local Windows workbench for the seven CSST106 laboratory activities. The app includes experiment controls, saved results and digital analyses.
 
+## Online demonstrations
+
+Project site: [CSST106 Vision laboratory](https://jush-ua.github.io/CSST-106/).
+
+The GitHub Pages site presents all seven experiments and links to the Python demonstration app once its Streamlit Community Cloud deployment is verified. The hosted app supports image processing and inference, completed PCA/training results, and session downloads. Training and dataset editing remain local. See [deployment/README.md](deployment/README.md) for hosting setup, runtime assets and limits.
+
 ## Start
 
 Open PowerShell in this folder and run:
@@ -127,4 +133,4 @@ See `IMPLEMENTATION_STATUS.md` for measured results, verification and environmen
 
 Source is published at https://github.com/jush-ua/CSST-106. The repository URL has already been submitted to the class spreadsheet for the course. The repository includes source, dependency versions, selected experiment outputs and the PCA PDF. Environments, raw datasets and trained weights remain local. See `IMPLEMENTATION_STATUS.md` for execution and verification details.
 
-Lab 06 still-image/video comparison, reports and the private weights/output bundle are produced with `lab06.py`; see the curation guide for exact commands. Raw inputs, annotation sheets, videos and weights stay local. `publish-summary` explicitly copies only numerical metrics, analysis and training/confusion charts into `examples/lab06_custom` for source publication. The ten reserved still images demonstrate Part 4's new-images-or-video inference step. Live webcam testing remains unperformed because this PC has no webcam.
+Lab 06 still-image/video comparison, reports and the private weights/output bundle are produced with `lab06.py`; see the curation guide for exact commands. Raw inputs, annotation sheets and videos stay local. The online demo downloads the published custom model from the demo-assets-v1 Release. `publish-summary` explicitly copies only numerical metrics, analysis and training/confusion charts into `examples/lab06_custom` for source publication. The ten reserved still images demonstrate Part 4's new-images-or-video inference step. Live webcam testing remains unperformed because this PC has no webcam.

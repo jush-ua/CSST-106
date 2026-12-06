@@ -14,7 +14,7 @@
   },
   "surf": {
     "url": "https://github.com/jush-ua/CSST-106/releases/download/demo-assets-v1/surf-cp311-manylinux2014-x86_64.tar.gz",
-    "sha256": null
+    "sha256": "73e223a8ee5095a548185a844def6a1344f021fcd07e18ecbf0e8632e5607b2e"
   },
   "app_url": null
 }

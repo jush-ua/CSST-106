@@ -1,15 +1,21 @@
 """Exchange PNGs with the isolated nonfree build; never substitute for SURF."""
 import json
 import subprocess
+import os
 from pathlib import Path
 
 import cv2
 from core import ROOT
 
 
+def surf_python():
+    override = os.environ.get('CSST106_SURF_PYTHON')
+    return Path(override) if override else ROOT / '.surf-venv' / ('Scripts/python.exe' if os.name=='nt' else 'bin/python')
+
+
 def run_surf_comparison(folder, threshold=400, upright=False, ratio=.75):
     folder = Path(folder)
-    python = ROOT / '.surf-venv/Scripts/python.exe'
+    python = surf_python()
     if not python.exists():
         raise RuntimeError('SURF environment is missing. Run setup-surf.ps1 before Lab 04.')
     command = [str(python), str(ROOT / 'surf_worker.py'), str(folder),

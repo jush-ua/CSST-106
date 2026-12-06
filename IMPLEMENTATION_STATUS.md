@@ -52,3 +52,7 @@ The .venv, .surf-venv and data paths are directory junctions to D:\CSST106-build
 The PC has no webcam. Live camera capture remains untested. The ten reserved still images cover Lab 06's new-images-or-video inference step. A separate 12-frame Coffee-derived video fixture verifies uploaded-video processing: all 12 output frames decode at the source 12 FPS. This fixture measures the video pipeline and is not live camera footage.
 
 Lab 06 training freezes the dataset and split metadata. Two optimizer-bearing checkpoints and an atomic progress pointer support interrupted runs. Pilots remain separate from completed models, and the held-out test evaluation runs only after 100 epochs. See LAB06_GUIDE.md for reproducible commands and examples/lab06_custom/DEMO_ANALYSIS.md for result interpretation.
+
+## Online demonstration deployment
+
+The hosted entry point cloud/app.py provides session-private image processing and inference, with completed PCA and YOLO training results. Training and dataset modification remain local. A GitHub Pages entry site is built by ci/build_pages.py; the verified Streamlit URL is configured separately in deployment/assets.json. The custom YOLO checkpoint is distributed as a GitHub Release asset with a SHA-256 checksum. A Linux nonfree SURF package is built separately from pinned OpenCV/opencv_contrib 4.12.0 sources. See deployment/README.md for deployment status and verification steps.

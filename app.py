@@ -307,7 +307,8 @@ try:
             all_images={'input_a':im,'input_b':b};stats=[]
             for algo in ['ORB','SIFT']:
                 matched,rich,metric=features(im,b,algo,ratio=ratio);all_images[algo+'_matches']=matched;all_images[algo+'_keypoints']=rich;stats.append(metric)
-            worker_python=ROOT/'.surf-venv'/'Scripts'/'python.exe'
+            from feature_runner import surf_python
+            worker_python=surf_python()
             if worker_python.exists():
                 f=save_run('surf_input',dict(threshold=threshold,upright=upright,ratio=ratio),{'a':im,'b':b})
                 from feature_runner import run_surf_comparison
